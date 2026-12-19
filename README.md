@@ -4,6 +4,8 @@ I work in manufacturing in Charlotte, NC. A lot of my day involves getting data 
 
 [Project notes](https://www.johnholloway.us/) · [LinkedIn](https://www.linkedin.com/in/johnlholloway)
 
+<img align="right" src="panda.png" alt="Trashiest Panda, a raccoon with a chat bubble" width="144">
+
 ## Trashiest Panda
 
 One of the things I use most is a raccoon in Discord. I call him Trashiest Panda. Getting him to answer a question was the easy part. The part I keep working on is getting him to know when to stay out of the conversation.
